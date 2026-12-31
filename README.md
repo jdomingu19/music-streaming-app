@@ -12,6 +12,22 @@ cd ..
 cd backend/
 ```
 
+```bash
+npm init -y
+```
+
+```bash
+npm install express mongoose dotenv cloudinary cors @clerk/express socket.io
+```
+
+```bash
+npm install -D nodemon
+```
+
+```bash
+node src/index.js
+```
+
 ### Frontend
 
 ```bash

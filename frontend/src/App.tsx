@@ -2,7 +2,9 @@
 // Web Development Bootcamp ~ @burakorkmez
 // Frontend ~ App.tsx
 
-import { Button } from "./components/ui/button";
+// ?
+import { Show, SignInButton, SignUpButton, UserButton } from "@clerk/react";
+import { Button } from "./components/ui/button.tsx";
 
 /**
  *
@@ -11,8 +13,19 @@ import { Button } from "./components/ui/button";
 const App = () => {
   return (
     <>
-      <h1 className="text-xl">Music Streaming App</h1>
-      <Button variant={"outline"}>Click Me!</Button>
+      <header>
+        <Show when="signed-out">
+          <SignInButton>
+            <Button>Sign In</Button>
+          </SignInButton>
+          <SignUpButton>
+            <Button>Sign Up</Button>
+          </SignUpButton>
+        </Show>
+        <Show when="signed-in">
+          <UserButton />
+        </Show>
+      </header>
     </>
   );
 };
