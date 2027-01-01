@@ -21,6 +21,9 @@ const app = express();
 const PORT = process.env.PORT;
 
 // ?
+app.use(express.json());
+
+// ?
 app.use("/api/users", userRoutes);
 app.use("/api/auth", authRoutes);
 app.use("/api/admin", adminRoutes);

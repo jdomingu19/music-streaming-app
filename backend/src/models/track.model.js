@@ -38,7 +38,4 @@ const trackSchema = new mongoose.Schema(
 );
 
 // ?
-const Track = mongoose.model("Track", trackSchema);
-
-// ?
-export default Track;
+export const Track = mongoose.model("Track", trackSchema);
